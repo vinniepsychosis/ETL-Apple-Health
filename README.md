@@ -26,10 +26,10 @@ The data is then processed and transformed using **AWS** services, queried throu
 + Analytics and Visualization : Athena, Streamlit
 
 ## Prerequisites
-The above tech stack and an iCloud Account with Apple Health Data synced regularly from Apple Watch are required. If you don't have an account, you can download my [Health Dataset](https://github.com/vinamrgrover/ETL-Apple-Health/files/11360011/apple_health_export.zip)
+The above tech stack and an iCloud Account with Apple Health Data synced regularly from Apple Watch are required.
 
 ## Workflow
-1. The Data is Exported from Apple Health to iCloud (Download [here](https://github.com/vinamrgrover/ETL-Apple-Health/files/11360011/apple_health_export.zip))
+1. The Data is Exported from Apple Health to iCloud
 
 2. The Data is then transfered locally to an S3 Bucket using AWS CLI. 
 
